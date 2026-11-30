@@ -98,7 +98,10 @@ record: open, applied or dismissed.
 - **Mermaid diff** (off by default): changed flowcharts colored in the preview.
 - **Archive**: edits and asks older than 7 days leave review on their own.
 - **Plugins**: optional local plugins hear every change and can add commands.
-- **Other agents**: Cursor and Codex get the same MCP tools.
+- **Other agents**: Cursor and Codex get the same MCP tools. An agent without MCP runs
+  them from the shell: `node <imprimatur>/mcp/cli.mjs` lists them,
+  `node <imprimatur>/mcp/cli.mjs record_add --task "#58" --kind note --title "..."` runs one
+  (arguments as `--name value`, one JSON object, or `-` for JSON on stdin; JSON out).
 
 ## Install
 
