@@ -159,7 +159,7 @@ const SECTION = {
  * @type {Array<{name: string, title: string, description: string, inputSchema: any, outputSchema: any,
  *   readOnly?: boolean, idempotent?: boolean}>}
  */
-const TOOLS = [
+export const TOOLS = [
   {
     name: "where_we_left_off",
     title: "Where we left off",
